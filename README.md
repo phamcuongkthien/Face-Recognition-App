@@ -14,8 +14,6 @@
 - Bảo vệ dữ liệu sinh trắc: ghi nhận đồng ý, mã hóa vector khuôn mặt, nhật ký kiểm toán.
 - Xuất báo cáo điểm danh ra **Excel**.
 
-> Đây là phiên bản web, thay thế phiên bản Desktop (Tkinter + `face_recognition`) ban đầu của nhóm.
-
 ## 2. Thành viên và phân công
 
 | STT | Họ và tên | MSSV | Vai trò | Công việc chính | Nhánh Git |
