@@ -1,0 +1,40 @@
+camera:
+  source: 0
+  backend: DSHOW
+  width: 1280
+  height: 720
+  fps: 30
+  reconnect_delay_sec: 2.0
+detect:
+  model_pack: buffalo_s
+  det_model_path: models/det_500m.onnx
+  rec_model_path: models/w600k_mbf.onnx
+  antispoof_model_path: models/minifasnet_v2.onnx
+  det_size:
+  - 640
+  - 640
+  det_thresh: 0.5
+  nms_thresh: 0.4
+  detect_interval_ms: 400
+  track_interval_ms: 100
+thresholds:
+  cosine_match: 0.7
+  margin: 0.05
+  min_face_px_full: 80
+  min_face_px_recog: 45
+  liveness_thresh: 0.55
+  vote_window: 5
+  vote_min_hits: 3
+  min_sharpness: 35.0
+  max_yaw_deg: 35.0
+  max_pitch_deg: 30.0
+presence:
+  late_grace_minutes: 10
+  absent_gap_seconds: 120
+  tick_interval_sec: 1.0
+snapshot:
+  ttl_seconds: 300
+retention:
+  snapshot_days: 7
+  evidence_days: 30
+  audit_log_days: 180
